@@ -1,0 +1,196 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-whc_version="25.0">
+    <head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="DC.rights.owner" content="(C) Copyright 2025"/><meta name="copyright" content="(C) Copyright 2025"/><meta name="generator" content="DITA-OT"/><meta name="DC.type" content="task"/><meta name="description" content="介绍注册Zotero账户并启用官方云存储服务，以实现题录数据与附件自动化同步的方法。"/><meta name="DC.relation" content="../陈颖-Zotero/6_2.html"/><meta name="DC.format" content="HTML5"/><meta name="DC.identifier" content="_6_2_1"/>        
+      <title>6.2.1 配置官方同步服务（Zotero Sync）</title><!--  Generated with Oxygen version 25.0, build number 2022100714.  --><meta name="wh-path2root" content="../"/><meta name="wh-toc-id" content="_6_2_1-d718e612"/><meta name="wh-source-relpath" content="../../技术写作（陈颖%20周嘉钰%20刘贝贝）/Zotero使用手册/陈颖-Zotero/6_2_1.dita"/><meta name="wh-out-relpath" content="陈颖-Zotero/6_2_1.html"/>
+
+    <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2022100714"/>
+    <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2022100714"/>
+
+    <script>
+        var oxy_webhelp_navlinks = {};
+    </script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20251224110321"></script>
+    <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2022100714"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20251224110321"></script>
+    <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2022100714"></script>
+    <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2022100714"></script>
+<link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2022100714"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/notes.css?buildId=2022100714"/></head>
+
+    <body id="_6_2_1" class="wh_topic_page frmBody">
+        <a href="#wh_topic_body" class="sr-only sr-only-focusable">
+            Jump to main content
+        </a>
+        
+        
+        
+        
+        <header class="navbar navbar-default wh_header">
+    <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md navbar-dark">
+            <div class="wh_logo_and_publication_title_container">
+                <div class="wh_logo_and_publication_title">
+                    
+                    
+                    <div class=" wh_publication_title "><a href="../index.html"><span class="title">ZOTERO使用手册</span></a></div>
+                    
+                </div>
+                
+                <button type="button" data-target="#wh_top_menu_and_indexterms_link" id="wh_menu_mobile_button" data-toggle="collapse" class="navbar-toggler collapsed wh_toggle_button" aria-expanded="false" aria-label="Toggle menu" aria-controls="wh_top_menu_and_indexterms_link">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+                
+                <nav class=" wh_top_menu " aria-label="Menu Container"><ul role="menubar" aria-label="Menu"><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="_1-d718e11-mi" data-tocid="_1-d718e11" data-state="not-ready" class=" topicref " data-id="_1"><span class="title"><a href="../%E5%88%98%E8%B4%9D%E8%B4%9D-Zotero/1.%20%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%89%E8%A3%85/1.%20%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%89%E8%A3%85.html">入门与安装</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="_1-d718e219-mi" data-tocid="_1-d718e219" data-state="not-ready" class=" topicref " data-id="_1"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/2.html">文献库管理</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="general-desc-d718e272-mi" data-tocid="general-desc-d718e272" data-state="not-ready" class=" topicref " data-id="general-desc"><span class="title"><a href="../%E5%91%A8%E5%98%89%E9%92%B0-Zotero/general-desc.html">文献导入与管理</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="general-desc-d718e456-mi" data-tocid="general-desc-d718e456" data-state="not-ready" class=" topicref " data-id="general-desc"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4.html">文献阅读与笔记</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="citation_writing-d718e510-mi" data-tocid="citation_writing-d718e510" data-state="not-ready" class=" topicref " data-id="citation_writing"><span class="title"><a href="../%E5%88%98%E8%B4%9D%E8%B4%9D-Zotero/5.%20%E5%BC%95%E7%94%A8%E4%B8%8E%E5%86%99%E4%BD%9C/5_%E5%BC%95%E7%94%A8%E4%B8%8E%E5%86%99%E4%BD%9C.html">引用与写作</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="citation_writing-d718e585-mi" data-tocid="citation_writing-d718e585" data-state="not-ready" class=" topicref " data-id="citation_writing"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6.html">同步与协作</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="topic_xbb_bhb_rhc-d718e665-mi" data-tocid="topic_xbb_bhb_rhc-d718e665" data-state="not-ready" class=" topicref " data-id="topic_xbb_bhb_rhc"><span class="title"><a href="../%E5%91%A8%E5%98%89%E9%92%B0-Zotero/.html">疑难解答</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="topic_xbb_bhb_rhc-d718e834-mi" data-tocid="topic_xbb_bhb_rhc-d718e834" data-state="not-ready" class=" topicref " data-id="topic_xbb_bhb_rhc"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/9.html">附录</a></span></span></li></ul></nav>
+                
+                
+            </div>
+        </div>
+    </div>
+</header>
+        
+        
+         
+        
+        <div class=" wh_search_input navbar-form wh_topic_page_search search " role="form">
+            
+            
+            
+            <form id="searchForm" method="get" role="search" action="../search.html"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" aria-label="Search query" required="required"/><button type="submit" class="wh_search_button" aria-label="Search"><span class="search_input_text">Search</span></button></div></form>
+            
+            
+            
+        </div>
+        
+        <div class="container-fluid" id="wh_topic_container">
+            <div class="row">
+
+                <nav class="wh_tools d-print-none navbar-expand-md" aria-label="Tools">
+                    
+                    <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol class="d-print-none"><li><span class="home"><a href="../index.html"><span>Home</span></a></span></li><li><div class="topicref" data-id="citation_writing"><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6.html">同步与协作</a></div></div></li><li><div class="topicref" data-id="citation_writing"><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_2.html">6.2 跨设备同步</a></div></div></li><li class="active"><div class="topicref" data-id="_6_2_1"><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_2_1.html">6.2.1 配置官方同步服务（Zotero Sync）</a><div class="wh-tooltip"><p class="shortdesc">介绍注册Zotero账户并启用官方云存储服务，以实现题录数据与附件自动化同步的方法。</p></div></div></div></li></ol></div>
+                    
+                    
+                    
+                    <div class="wh_right_tools">
+                        <button class="wh_hide_highlight" aria-label="Toggle search highlights" title="Toggle search highlights"></button>
+                        <button class="webhelp_expand_collapse_sections" data-next-state="collapsed" aria-label="Collapse sections" title="Collapse sections"></button>
+                        
+                        
+                        
+                        
+                        <div class=" wh_print_link print d-none d-md-inline-block "><button onClick="window.print()" title="Print this page" aria-label="Print this page"></button></div>
+                        
+                        <button type="button" id="wh_toc_button" class="custom-toggler navbar-toggler collapsed wh_toggle_button navbar-light" aria-expanded="false" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    
+                </nav>
+            </div>
+            
+            
+            
+            
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav id="wh_publication_toc" class="col-lg-3 col-md-3 col-sm-12 d-md-block d-none d-print-none" aria-label="Table of Contents Container">
+                            <div id="wh_publication_toc_content">
+		                        
+                            	<div class=" wh_publication_toc " data-tooltip-position="right"><span class="expand-button-action-labels"><span id="button-expand-action" role="button" aria-label="Expand"></span><span id="button-collapse-action" role="button" aria-label="Collapse"></span><span id="button-pending-action" role="button" aria-label="Pending"></span></span><ul role="tree" aria-label="Table of Contents"><li role="treeitem" aria-expanded="true"><div data-tocid="citation_writing-d718e585" class="topicref" data-id="citation_writing" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action citation_writing-d718e585-link" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6.html" id="citation_writing-d718e585-link">同步与协作</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem"><div data-tocid="_6_1_zotero-d718e593" class="topicref" data-id="_6_1_zotero" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_1_zotero.html" id="_6_1_zotero-d718e593-link">6.1 Zotero同步机制与存储空间说明</a><div class="wh-tooltip"><p class="shortdesc">本节介绍Zotero的同步方案，解析数据同步与文件同步的逻辑差异。</p></div></div></div></li><li role="treeitem" aria-expanded="true"><div data-tocid="citation_writing-d718e604" class="topicref" data-id="citation_writing" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action citation_writing-d718e604-link" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_2.html" id="citation_writing-d718e604-link">6.2 跨设备同步</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem" class="active"><div data-tocid="_6_2_1-d718e612" class="topicref" data-id="_6_2_1" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_2_1.html" id="_6_2_1-d718e612-link">6.2.1 配置官方同步服务（Zotero Sync）</a><div class="wh-tooltip"><p class="shortdesc">介绍注册Zotero账户并启用官方云存储服务，以实现题录数据与附件自动化同步的方法。</p></div></div></div></li><li role="treeitem"><div data-tocid="_6_2_2_webdav-d718e623" class="topicref" data-id="_6_2_2_webdav" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_2_2_webdav.html" id="_6_2_2_webdav-d718e623-link">6.2.2 配置第三方WebDAV文件同步（坚果云）</a><div class="wh-tooltip"><p class="shortdesc">介绍利用第三方 WebDAV 云盘（如坚果云）实现大容量附件跨设备共享的方法。</p></div></div></div></li></ul></li><li role="treeitem" aria-expanded="false"><div data-tocid="citation_writing-d718e634" class="topicref" data-id="citation_writing" data-state="not-ready"><span role="button" tabindex="0" aria-labelledby="button-expand-action citation_writing-d718e634-link" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6_3.html" id="citation_writing-d718e634-link">6.3 团队协作</a></div></div></li></ul></li></ul></div>
+		                        
+                            </div>
+                        </nav>
+                    
+                    
+                    <div class="col-lg-9 col-md-9 col-sm-12" id="wh_topic_body">
+                        <button id="wh_close_publication_toc_button" class="close-toc-button d-none" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc" aria-expanded="true">
+                            <span class="close-toc-icon-container">
+                                <span class="close-toc-icon"></span>     
+                            </span>
+                        </button>
+                        
+                        
+                        <div class=" wh_topic_content body "><main role="main"><article class="- topic/topic task/task topic task" role="article" aria-labelledby="ariaid-title1">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1">6.2.1 配置官方同步服务（Zotero Sync）</h1>
+    
+    <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">介绍注册Zotero账户并启用官方云存储服务，以实现题录数据与附件自动化同步的方法。</p>
+        <section class="- topic/section task/context section context">
+            <p class="- topic/p p">官方同步方案将题录数据与附件统一存放于Zotero服务器。该方案具备最佳的系统兼容性，适合附件总量在300MB免费额度内的用户。</p>
+        </section>
+        <section class="- topic/ol task/steps ol steps"><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">注册并激活Zotero账户，参考<a class="- topic/xref xref" href="../%E5%88%98%E8%B4%9D%E8%B4%9D-Zotero/1.%20%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%89%E8%A3%85/1_4_1.html" title="介绍如何注册Zotero账户，并在桌面端与网页端完成登录操作。">1.4.1 注册与登录Zotero账户</a>。</span>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">开启官方云同步：</span>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    <div class="- topic/p p">返回软件，在 菜单栏点击“编辑-
+                            首选项-同步”(Windows)/“Zotero-设置-同步”(MacOS)，输入用户名与密码，点击“启用同步”进入详细设置页。<div class="table-container"><table class="- topic/table table frame-none" id="_6_2_1__table_yvs_vdn_shc" data-ofbid="_6_2_1__table_yvs_vdn_shc" data-cols="1"><caption></caption><colgroup><col style="width:100%"/></colgroup><tbody class="- topic/tbody tbody">
+                                    <tr class="- topic/row">
+                                        <td class="- topic/entry entry align-center colsep-0 rowsep-0 valign-middle">
+                                            <img class="- topic/image image" id="_6_2_1__image_v2h_vfn_shc" src="../%E5%9B%BE%E7%89%87/%E6%88%AA%E5%B1%8F2025-12-23%2018.37.12.png" width="300"/></td>
+                                    </tr>
+                                </tbody></table></div></div>
+                </div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">配置同步选项：</span>
+                <ol type="a" class="- topic/ol task/substeps ol substeps">
+                    <li class="- topic/li task/substep li substep">
+                        <span class="- topic/ph task/cmd ph cmd">在“数据同步”区域，勾选“自动同步“及”同步全文内容”。</span>
+                    </li>
+                    <li class="- topic/li task/substep li substep">
+                        <span class="- topic/ph task/cmd ph cmd">在“文件同步”区域，将同步方式设置为 “Zotero”。</span>
+                    </li>
+                </ol>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    <div class="table-container"><table class="- topic/table table frame-none" id="_6_2_1__table_ajl_ygn_shc" data-ofbid="_6_2_1__table_ajl_ygn_shc" data-cols="2"><caption></caption><colgroup><col style="width:49.504950495049506%"/><col style="width:50.495049504950494%"/></colgroup><tbody class="- topic/tbody tbody">
+                                <tr class="- topic/row">
+                                    <td class="- topic/entry entry align-center colsep-0 rowsep-0 valign-middle">
+                                        <img class="- topic/image image" id="_6_2_1__image_pnh_mjn_shc" src="../%E5%9B%BE%E7%89%87/%E6%88%AA%E5%B1%8F2025-12-23%2018.41.19.png" height="140"/>
+                                    </td>
+                                    <td class="- topic/entry entry align-center colsep-0 rowsep-0 valign-middle"><img class="- topic/image image" id="_6_2_1__image_tgw_mjn_shc" src="../%E5%9B%BE%E7%89%87/%E6%88%AA%E5%B1%8F2025-12-23%2018.41.43.png" height="140"/></td>
+                                </tr>
+                            </tbody></table></div>
+                </div>
+            </li></ol></section>
+        <section class="- topic/section task/result section result">
+           
+            <p class="- topic/p p">配置完成后，主界面右上角的同步图标将转动或手动点击，待结束后即可在多终端访问同步内容，用户需确保各终端的同步方式为Zotero。</p>
+        </section>
+    </div>
+</article></main></div>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div> 
+        <footer class="navbar navbar-default wh_footer">
+  <div class=" footer-container mx-auto ">
+    <div>Generated by <a class="oxyFooter" href="http://www.oxygenxml.com/xml_webhelp.html" target="_blank">
+ &lt;oXygen/&gt; XML WebHelp
+ </a></div>
+  </div>
+</footer>
+        
+        <div id="go2top" class="d-print-none">
+            <span class="oxy-icon oxy-icon-up"></span>
+        </div>
+        
+        <div id="modal_img_large" class="modal">
+            <span class="close oxy-icon oxy-icon-remove"></span>
+            <div id="modal_img_container"></div>
+            <div id="caption"></div>
+        </div>
+        
+        
+        
+    </body>
+</html>

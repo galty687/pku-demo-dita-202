@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map>
+   <appContext helpID="_1" path="刘贝贝-Zotero/1.%20入门与安装/1.%20入门与安装.html"/>
+   <appContext helpID="zotero_software_overview"
+               path="刘贝贝-Zotero/1.%20入门与安装/1.1%20软件概述.html"/>
+   <appContext helpID="install_zotero_desktop"
+               path="刘贝贝-Zotero/1.%20入门与安装/1.2%20安装桌面端.html"/>
+   <appContext helpID="zotero_plugins" path="刘贝贝-Zotero/1.%20入门与安装/1.3%20常用插件.html"/>
+   <appContext helpID="_1_4" path="刘贝贝-Zotero/1.%20入门与安装/1_4.html"/>
+   <appContext helpID="account_registration_login"
+               path="刘贝贝-Zotero/1.%20入门与安装/1_4_1.html"/>
+   <appContext helpID="zotero_storage_space" path="刘贝贝-Zotero/1.%20入门与安装/1_4_2_0.html"/>
+   <appContext helpID="_1_5_0" path="刘贝贝-Zotero/1.%20入门与安装/1_5.html"/>
+   <appContext helpID="general_settings" path="刘贝贝-Zotero/1.%20入门与安装/1_5_1.html"/>
+   <appContext helpID="sync_settings" path="刘贝贝-Zotero/1.%20入门与安装/1_5_2.html"/>
+   <appContext helpID="citation_settings" path="刘贝贝-Zotero/1.%20入门与安装/1_5_3.html"/>
+   <appContext helpID="export_settings" path="刘贝贝-Zotero/1.%20入门与安装/1_5_4.html"/>
+   <appContext helpID="_1_6_0" path="刘贝贝-Zotero/1.%20入门与安装/1_6.html"/>
+   <appContext helpID="left_pane_navigation" path="刘贝贝-Zotero/1.%20入门与安装/1_6_1.html"/>
+   <appContext helpID="middle_pane_items" path="刘贝贝-Zotero/1.%20入门与安装/1_6_2.html"/>
+   <appContext helpID="right_pane_details" path="刘贝贝-Zotero/1.%20入门与安装/1_6_3.html"/>
+   <appContext helpID="_1_7_" path="刘贝贝-Zotero/1.%20入门与安装/1_7%20备份与恢复.html"/>
+   <appContext helpID="manual_backup" path="刘贝贝-Zotero/1.%20入门与安装/1_7_1.html"/>
+   <appContext helpID="cloud_sync_warning" path="刘贝贝-Zotero/1.%20入门与安装/1_7_2.html"/>
+   <appContext helpID="data_recovery" path="刘贝贝-Zotero/1.%20入门与安装/1_7_3.html"/>
+   <appContext helpID="_1" path="陈颖-Zotero/2.html"/>
+   <appContext helpID="_2_1" path="陈颖-Zotero/2_1.html"/>
+   <appContext helpID="_2_2" path="陈颖-Zotero/2_2.html"/>
+   <appContext helpID="_2_3" path="陈颖-Zotero/2_3.html"/>
+   <appContext helpID="_2_4" path="陈颖-Zotero/2_4.html"/>
+   <appContext helpID="general-desc" path="周嘉钰-Zotero/general-desc.html"/>
+   <appContext helpID="_3_1" path="周嘉钰-Zotero/3_1文献导入.html"/>
+   <appContext helpID="_3_1_1_drag_import" path="周嘉钰-Zotero/3_1_1通过pdf文件导入.html"/>
+   <appContext helpID="_3_1_2_web_capture" path="周嘉钰-Zotero/3_1_2.html"/>
+   <appContext helpID="_3_1_3_file_import" path="周嘉钰-Zotero/3_1_3.html"/>
+   <appContext helpID="_3_1_4_mendeley_import" path="周嘉钰-Zotero/3_1_4.html"/>
+   <appContext helpID="_3_2" path="周嘉钰-Zotero/3_2.html"/>
+   <appContext helpID="_3_2_2_auto_recognize" path="周嘉钰-Zotero/3_2_2.html"/>
+   <appContext helpID="_3_2_3" path="周嘉钰-Zotero/3_2_3.html"/>
+   <appContext helpID="_3_2_4" path="周嘉钰-Zotero/3_2_4.html"/>
+   <appContext helpID="_3_3" path="周嘉钰-Zotero/3_3.html"/>
+   <appContext helpID="_3_3_1" path="周嘉钰-Zotero/3_3_1.html"/>
+   <appContext helpID="_3_3_2" path="周嘉钰-Zotero/3_3_2.html"/>
+   <appContext helpID="_3_4" path="周嘉钰-Zotero/3_4.html"/>
+   <appContext helpID="_3_4" path="周嘉钰-Zotero/3_5.html"/>
+   <appContext helpID="_3_5" path="周嘉钰-Zotero/3_6.html"/>
+   <appContext helpID="_3_5_1" path="周嘉钰-Zotero/3_5_1.html"/>
+   <appContext helpID="_3_5_2" path="周嘉钰-Zotero/3_5_2.html"/>
+   <appContext helpID="general-desc" path="陈颖-Zotero/4.html"/>
+   <appContext helpID="_4_1" path="陈颖-Zotero/4_1.html"/>
+   <appContext helpID="_4_2" path="陈颖-Zotero/4_2.html"/>
+   <appContext helpID="_4_3" path="陈颖-Zotero/4_3.html"/>
+   <appContext helpID="_4_4" path="陈颖-Zotero/4_4.html"/>
+   <appContext helpID="citation_writing" path="刘贝贝-Zotero/5.%20引用与写作/5_引用与写作.html"/>
+   <appContext helpID="csl_style_concept" path="刘贝贝-Zotero/5.%20引用与写作/5_1.html"/>
+   <appContext helpID="enable_word_plugin" path="刘贝贝-Zotero/5.%20引用与写作/5_2.html"/>
+   <appContext helpID="insert_citation" path="刘贝贝-Zotero/5.%20引用与写作/5_3.html"/>
+   <appContext helpID="manage_bibliography" path="刘贝贝-Zotero/5.%20引用与写作/5_4.html"/>
+   <appContext helpID="change_citation_style" path="刘贝贝-Zotero/5.%20引用与写作/5-5.html"/>
+   <appContext helpID="unlink_citations" path="刘贝贝-Zotero/5.%20引用与写作/5-6.html"/>
+   <appContext helpID="citation_writing" path="陈颖-Zotero/6.html"/>
+   <appContext helpID="_6_1_zotero" path="陈颖-Zotero/6_1_zotero.html"/>
+   <appContext helpID="citation_writing" path="陈颖-Zotero/6_2.html"/>
+   <appContext helpID="_6_2_1" path="陈颖-Zotero/6_2_1.html"/>
+   <appContext helpID="_6_2_2_webdav" path="陈颖-Zotero/6_2_2_webdav.html"/>
+   <appContext helpID="citation_writing" path="陈颖-Zotero/6_3.html"/>
+   <appContext helpID="_6_3_1" path="陈颖-Zotero/6_3_1.html"/>
+   <appContext helpID="_6_3_2" path="陈颖-Zotero/6_3_2.html"/>
+   <appContext helpID="topic_xbb_bhb_rhc" path="周嘉钰-Zotero/.html"/>
+   <appContext helpID="_7_3" path="刘贝贝-Zotero/7.%20疑难解答/7.1%20安装问题/7.1.1%20.html"/>
+   <appContext helpID="install_update_failure"
+               path="刘贝贝-Zotero/7.%20疑难解答/7.1%20安装问题/7_1_1.html"/>
+   <appContext helpID="startup_crash_ui_issues"
+               path="刘贝贝-Zotero/7.%20疑难解答/7.1%20安装问题/7.1.2.html"/>
+   <appContext helpID="os_compatibility_issues"
+               path="刘贝贝-Zotero/7.%20疑难解答/7.1%20安装问题/7.1.3.html"/>
+   <appContext helpID="_7_3" path="陈颖-Zotero/7_2.html"/>
+   <appContext helpID="_7_2_1" path="陈颖-Zotero/7_2_1.html"/>
+   <appContext helpID="_7_2_2" path="陈颖-Zotero/7_2_2.html"/>
+   <appContext helpID="_7_2_3" path="陈颖-Zotero/7_2_3.html"/>
+   <appContext helpID="_7_3" path="周嘉钰-Zotero/7_1.html"/>
+   <appContext helpID="connector-icon-missing" path="周嘉钰-Zotero/7_3_1.html"/>
+   <appContext helpID="web-metadata-capture-failure" path="周嘉钰-Zotero/7_3_2.html"/>
+   <appContext helpID="attachments-not-saved" path="周嘉钰-Zotero/7_3_3.html"/>
+   <appContext helpID="_7_3" path="周嘉钰-Zotero/7_4.html"/>
+   <appContext helpID="word-plugin-not-visible" path="周嘉钰-Zotero/7_4_1_word.html"/>
+   <appContext helpID="word-citation-broken" path="周嘉钰-Zotero/7_4_2.html"/>
+   <appContext helpID="citation-missing-multi-device" path="周嘉钰-Zotero/7_4_3.html"/>
+   <appContext helpID="_7_3" path="陈颖-Zotero/7_5.html"/>
+   <appContext helpID="_7_5_1_syncing" path="陈颖-Zotero/7_5_1_syncing.html"/>
+   <appContext helpID="_7_5_2" path="陈颖-Zotero/7_5_2.html"/>
+   <appContext helpID="_7_5_3_pdf" path="陈颖-Zotero/7_5_3_pdf.html"/>
+   <appContext helpID="topic_xbb_bhb_rhc" path="陈颖-Zotero/9.html"/>
+   <appContext helpID="_9_1" path="陈颖-Zotero/9_1.html"/>
+   <appContext helpID="_9_2" path="陈颖-Zotero/9_2.html"/>
+</map>

@@ -1,0 +1,194 @@
+<!DOCTYPE html><html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" data-whc_version="25.0">
+    <head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta http-equiv="X-UA-Compatible" content="IE=edge"/><meta name="DC.rights.owner" content="(C) Copyright 2025"/><meta name="copyright" content="(C) Copyright 2025"/><meta name="generator" content="DITA-OT"/><meta name="DC.type" content="task"/><meta name="description" content="本节介绍下载、安装Zotero PDF Translate插件，并配置翻译引擎API以实现文献内容的自动化翻译的方法。"/><meta name="DC.relation" content="../陈颖-Zotero/4.html"/><meta name="DC.format" content="HTML5"/><meta name="DC.identifier" content="_4_2"/>        
+      <title>4.2 文献翻译</title><!--  Generated with Oxygen version 25.0, build number 2022100714.  --><meta name="wh-path2root" content="../"/><meta name="wh-toc-id" content="_4_2-d718e475"/><meta name="wh-source-relpath" content="../../技术写作（陈颖%20周嘉钰%20刘贝贝）/Zotero使用手册/陈颖-Zotero/4_2.dita"/><meta name="wh-out-relpath" content="陈颖-Zotero/4_2.html"/>
+
+    <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/commons.css?buildId=2022100714"/>
+    <link rel="stylesheet" type="text/css" href="../oxygen-webhelp/app/topic.css?buildId=2022100714"/>
+
+    <script>
+        var oxy_webhelp_navlinks = {};
+    </script>
+    <script src="../oxygen-webhelp/app/options/properties.js?buildId=20251224110321"></script>
+    <script src="../oxygen-webhelp/app/localization/strings.js?buildId=2022100714"></script>
+    <script src="../oxygen-webhelp/app/search/index/keywords.js?buildId=20251224110321"></script>
+    <script defer="defer" src="../oxygen-webhelp/app/commons.js?buildId=2022100714"></script>
+    <script defer="defer" src="../oxygen-webhelp/app/topic.js?buildId=2022100714"></script>
+<link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/oxygen.css?buildId=2022100714"/><link rel="stylesheet" type="text/css" href="../oxygen-webhelp/template/notes.css?buildId=2022100714"/></head>
+
+    <body id="_4_2" class="wh_topic_page frmBody">
+        <a href="#wh_topic_body" class="sr-only sr-only-focusable">
+            Jump to main content
+        </a>
+        
+        
+        
+        
+        <header class="navbar navbar-default wh_header">
+    <div class="container-fluid">
+        <div class="wh_header_flex_container navbar-nav navbar-expand-md navbar-dark">
+            <div class="wh_logo_and_publication_title_container">
+                <div class="wh_logo_and_publication_title">
+                    
+                    
+                    <div class=" wh_publication_title "><a href="../index.html"><span class="title">ZOTERO使用手册</span></a></div>
+                    
+                </div>
+                
+                <button type="button" data-target="#wh_top_menu_and_indexterms_link" id="wh_menu_mobile_button" data-toggle="collapse" class="navbar-toggler collapsed wh_toggle_button" aria-expanded="false" aria-label="Toggle menu" aria-controls="wh_top_menu_and_indexterms_link">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="wh_top_menu_and_indexterms_link collapse navbar-collapse" id="wh_top_menu_and_indexterms_link">
+                
+                <nav class=" wh_top_menu " aria-label="Menu Container"><ul role="menubar" aria-label="Menu"><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="_1-d718e11-mi" data-tocid="_1-d718e11" data-state="not-ready" class=" topicref " data-id="_1"><span class="title"><a href="../%E5%88%98%E8%B4%9D%E8%B4%9D-Zotero/1.%20%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%89%E8%A3%85/1.%20%E5%85%A5%E9%97%A8%E4%B8%8E%E5%AE%89%E8%A3%85.html">入门与安装</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="_1-d718e219-mi" data-tocid="_1-d718e219" data-state="not-ready" class=" topicref " data-id="_1"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/2.html">文献库管理</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="general-desc-d718e272-mi" data-tocid="general-desc-d718e272" data-state="not-ready" class=" topicref " data-id="general-desc"><span class="title"><a href="../%E5%91%A8%E5%98%89%E9%92%B0-Zotero/general-desc.html">文献导入与管理</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="general-desc-d718e456-mi" data-tocid="general-desc-d718e456" data-state="not-ready" class=" topicref " data-id="general-desc"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4.html">文献阅读与笔记</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="citation_writing-d718e510-mi" data-tocid="citation_writing-d718e510" data-state="not-ready" class=" topicref " data-id="citation_writing"><span class="title"><a href="../%E5%88%98%E8%B4%9D%E8%B4%9D-Zotero/5.%20%E5%BC%95%E7%94%A8%E4%B8%8E%E5%86%99%E4%BD%9C/5_%E5%BC%95%E7%94%A8%E4%B8%8E%E5%86%99%E4%BD%9C.html">引用与写作</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="citation_writing-d718e585-mi" data-tocid="citation_writing-d718e585" data-state="not-ready" class=" topicref " data-id="citation_writing"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/6.html">同步与协作</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="topic_xbb_bhb_rhc-d718e665-mi" data-tocid="topic_xbb_bhb_rhc-d718e665" data-state="not-ready" class=" topicref " data-id="topic_xbb_bhb_rhc"><span class="title"><a href="../%E5%91%A8%E5%98%89%E9%92%B0-Zotero/.html">疑难解答</a></span></span></li><li role="menuitem" aria-haspopup="true" aria-expanded="false" class="has-children"><span id="topic_xbb_bhb_rhc-d718e834-mi" data-tocid="topic_xbb_bhb_rhc-d718e834" data-state="not-ready" class=" topicref " data-id="topic_xbb_bhb_rhc"><span class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/9.html">附录</a></span></span></li></ul></nav>
+                
+                
+            </div>
+        </div>
+    </div>
+</header>
+        
+        
+         
+        
+        <div class=" wh_search_input navbar-form wh_topic_page_search search " role="form">
+            
+            
+            
+            <form id="searchForm" method="get" role="search" action="../search.html"><div><input type="search" placeholder="Search " class="wh_search_textfield" id="textToSearch" name="searchQuery" aria-label="Search query" required="required"/><button type="submit" class="wh_search_button" aria-label="Search"><span class="search_input_text">Search</span></button></div></form>
+            
+            
+            
+        </div>
+        
+        <div class="container-fluid" id="wh_topic_container">
+            <div class="row">
+
+                <nav class="wh_tools d-print-none navbar-expand-md" aria-label="Tools">
+                    
+                    <div data-tooltip-position="bottom" class=" wh_breadcrumb "><ol class="d-print-none"><li><span class="home"><a href="../index.html"><span>Home</span></a></span></li><li><div class="topicref" data-id="general-desc"><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4.html">文献阅读与笔记</a></div></div></li><li class="active"><div class="topicref" data-id="_4_2"><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4_2.html">4.2 文献翻译</a><div class="wh-tooltip"><p class="shortdesc">本节介绍下载、安装Zotero PDF Translate插件，并配置翻译引擎API以实现文献内容的自动化翻译的方法。</p></div></div></div></li></ol></div>
+                    
+                    
+                    
+                    <div class="wh_right_tools">
+                        <button class="wh_hide_highlight" aria-label="Toggle search highlights" title="Toggle search highlights"></button>
+                        <button class="webhelp_expand_collapse_sections" data-next-state="collapsed" aria-label="Collapse sections" title="Collapse sections"></button>
+                        
+                        
+                        
+                        
+                        <div class=" wh_print_link print d-none d-md-inline-block "><button onClick="window.print()" title="Print this page" aria-label="Print this page"></button></div>
+                        
+                        <button type="button" id="wh_toc_button" class="custom-toggler navbar-toggler collapsed wh_toggle_button navbar-light" aria-expanded="false" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc">
+                            <span class="navbar-toggler-icon"></span>
+                        </button>
+                    </div>
+                    
+                </nav>
+            </div>
+            
+            
+            
+            
+            <div class="wh_content_area">
+                <div class="row">
+                    
+                        <nav id="wh_publication_toc" class="col-lg-3 col-md-3 col-sm-12 d-md-block d-none d-print-none" aria-label="Table of Contents Container">
+                            <div id="wh_publication_toc_content">
+		                        
+                            	<div class=" wh_publication_toc " data-tooltip-position="right"><span class="expand-button-action-labels"><span id="button-expand-action" role="button" aria-label="Expand"></span><span id="button-collapse-action" role="button" aria-label="Collapse"></span><span id="button-pending-action" role="button" aria-label="Pending"></span></span><ul role="tree" aria-label="Table of Contents"><li role="treeitem" aria-expanded="true"><div data-tocid="general-desc-d718e456" class="topicref" data-id="general-desc" data-state="expanded"><span role="button" tabindex="0" aria-labelledby="button-collapse-action general-desc-d718e456-link" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4.html" id="general-desc-d718e456-link">文献阅读与笔记</a></div></div><ul role="group" class="navbar-nav nav-list"><li role="treeitem"><div data-tocid="_4_1-d718e464" class="topicref" data-id="_4_1" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4_1.html" id="_4_1-d718e464-link">4.1 文献阅读</a><div class="wh-tooltip"><p class="shortdesc">本节介绍在软件内打开PDF附件并使用缩放、翻页及多页签切换等基础阅读功能，以及自定义PDF阅读器的方法；</p></div></div></div></li><li role="treeitem" class="active"><div data-tocid="_4_2-d718e475" class="topicref" data-id="_4_2" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4_2.html" id="_4_2-d718e475-link">4.2 文献翻译</a><div class="wh-tooltip"><p class="shortdesc">本节介绍下载、安装Zotero PDF Translate插件，并配置翻译引擎API以实现文献内容的自动化翻译的方法。</p></div></div></div></li><li role="treeitem"><div data-tocid="_4_3-d718e486" class="topicref" data-id="_4_3" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4_3.html" id="_4_3-d718e486-link">4.3 文献批注</a><div class="wh-tooltip"><p class="shortdesc">本节介绍在阅读过程中对重点文字涂色、添加气泡注释、插入文字说明或截取图表的方法。</p></div></div></div></li><li role="treeitem"><div data-tocid="_4_4-d718e497" class="topicref" data-id="_4_4" data-state="leaf"><span role="button" class="wh-expand-btn"></span><div class="title"><a href="../%E9%99%88%E9%A2%96-Zotero/4_4.html" id="_4_4-d718e497-link">4.4 笔记功能</a><div class="wh-tooltip"><p class="shortdesc">本节介绍Zotero笔记系统的结构化存储的方法。</p></div></div></div></li></ul></li></ul></div>
+		                        
+                            </div>
+                        </nav>
+                    
+                    
+                    <div class="col-lg-9 col-md-9 col-sm-12" id="wh_topic_body">
+                        <button id="wh_close_publication_toc_button" class="close-toc-button d-none" aria-label="Toggle publishing table of content" aria-controls="wh_publication_toc" aria-expanded="true">
+                            <span class="close-toc-icon-container">
+                                <span class="close-toc-icon"></span>     
+                            </span>
+                        </button>
+                        
+                        
+                        <div class=" wh_topic_content body "><main role="main"><article class="- topic/topic task/task topic task" role="article" aria-labelledby="ariaid-title1">
+    <h1 class="- topic/title title topictitle1" id="ariaid-title1">4.2 文献翻译</h1>
+    
+    <div class="- topic/body task/taskbody body taskbody"><p class="- topic/shortdesc shortdesc">本节介绍下载、安装Zotero PDF Translate插件，并配置翻译引擎API以实现文献内容的自动化翻译的方法。</p>
+        <section class="- topic/section task/context section context">在处理跨语言文献时，高效的翻译功能能够显著缩短文献初筛与深度研读的时间。Zotero支持对选定文本进行即时翻译，并允许将翻译结果直接转化为批注或笔记，从而实现译文与原文的对照存储。</section>
+        <section class="- topic/ol task/steps ol steps"><ol class="- topic/ol task/steps ol steps"><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">安装插件：</span>
+                <ol type="a" class="- topic/ol task/substeps ol substeps" id="_4_2__substeps_a4p_2tp_rhc" data-ofbid="_4_2__substeps_a4p_2tp_rhc">
+                    <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">打开PDF Translate的下载地址：<a class="- topic/xref xref" href="https://github.com/windingwind/zotero-pdf-translate" target="_blank" rel="external noopener">https://github.com/windingwind/zotero-pdf-translate</a>打开右下角的链接，下载最新版本的PDF
+                            Translate插件。
+                        <img class="- topic/image image" id="_4_2__image_mmt_jrp_rhc" src="images/zotero-pdf-translate.jpg" height="261" width="520"/></span>
+                        <div class="- topic/itemgroup task/info itemgroup info">
+                            <div class="- topic/note note attention note_attention" id="_4_2__note_elg_qrp_rhc" data-ofbid="_4_2__note_elg_qrp_rhc"><span class="note__title">Attention:</span> 下载后不要双击安装！</div>
+                        </div>
+                    </li>
+                <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">打开Zotero，点击“工具 – 附加组件”，打开插件窗口。</span>
+                    </li>
+                <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">在插件窗口，点击右上角齿轮，打开“install Add-on From
+                            File”,选择刚下载好的zotero-pdf-translate.xpi文件，安装完成。</span>
+                        <div class="- topic/itemgroup task/stepresult itemgroup stepresult">安装好以后，会在插件列表看到这个插件。</div>
+                    </li>
+                <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">重启后即可使用。</span>
+                    </li>
+                <li class="- topic/li task/substep li substep substepexpand">
+                        <span class="- topic/ph task/cmd ph cmd">点击“编辑 – 首选项 – 翻译”(Windows)/“Zotero – 设置 – 翻译”(MacOS)可以打开PDF
+                            Translate插件的设置面板，可按需求完成设置。 </span>
+                    </li>
+                </ol>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">在Zotero中打开一篇文献，用鼠标划取一段文字，会在附近弹出一个带有翻译结果的小窗口。同时，整个Zotero界面右边也给出了PDF
+                    Translate插件的Translate面板。</span>
+                <div class="- topic/itemgroup task/info itemgroup info">PDF Translate插件的Translate面板提供了多种翻译引擎，包括我们常用的谷歌、有道等，可以自行选择一种翻译引擎。 除了翻译引擎，PDF
+                    Translate插件还提供了各式各样的翻译语言，可以自主设置。</div>
+                <div class="- topic/itemgroup task/info itemgroup info">
+                    <p class="- topic/p p">除了展示翻译结果，PDF Translate插件的Translate面板还提供了复制按键，用户可以复制原文或者译文或者两者。</p>
+                </div>
+            </li><li class="- topic/li task/step li step">
+                <span class="- topic/ph task/cmd ph cmd">在界面右边为条目笔记的状态下，划取一段文字后附近弹出带有翻译结果的小窗口后，可以点击“添加笔记”将原文与译文一同添加到笔记中；或者左侧注释栏打开后，翻译注释，也可以添加到笔记当中。</span>
+            </li></ol></section>
+    </div>
+</article></main></div>
+                        
+                        
+                        
+                        
+                        
+                        
+                    </div>
+                    
+                </div>
+            </div>
+            
+            
+            
+        </div> 
+        <footer class="navbar navbar-default wh_footer">
+  <div class=" footer-container mx-auto ">
+    <div>Generated by <a class="oxyFooter" href="http://www.oxygenxml.com/xml_webhelp.html" target="_blank">
+ &lt;oXygen/&gt; XML WebHelp
+ </a></div>
+  </div>
+</footer>
+        
+        <div id="go2top" class="d-print-none">
+            <span class="oxy-icon oxy-icon-up"></span>
+        </div>
+        
+        <div id="modal_img_large" class="modal">
+            <span class="close oxy-icon oxy-icon-remove"></span>
+            <div id="modal_img_container"></div>
+            <div id="caption"></div>
+        </div>
+        
+        
+        
+    </body>
+</html>
